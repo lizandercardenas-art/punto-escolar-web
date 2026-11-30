@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Punto Escolar: útiles escolares y papelería.">
+<title>Punto Escolar | Papelería</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="#inicio"><span>PE</span><b>Punto <em>Escolar</em><small>TODO PARA APRENDER</small></b></a>
+<button class="menu" id="menu" aria-label="Abrir menú">☰</button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+<button class="cart-open" id="openCart">🛒 Carrito <b id="count">0</b></button>
+</header>
+<main>
+<section class="hero" id="inicio"><div><label>PAPELERÍA · ESCOLAR · CREATIVIDAD</label><h1>Todo para <i>aprender</i> y crear.</h1><p>Útiles escolares, materiales de oficina y artículos de arte en un solo lugar.</p><a class="btn" href="#catalogo">Explorar catálogo →</a><p class="small">✓ Variedad para estudiar　 ✓ Atención cercana</p></div><div class="art"><div class="circle">✦</div><div class="paper p1">✏️<small>Ideas nuevas</small></div><div class="paper p2">📚<small>Aprende cada día</small></div></div></section>
+<section class="benefits"><div>📚 <span><b>Útiles escolares</b><small>Para cada etapa</small></span></div><div>🖍️ <span><b>Arte y creatividad</b><small>Colores e inspiración</small></span></div><div>📎 <span><b>Oficina y papelería</b><small>Organiza tus ideas</small></span></div></section>
+<section class="section" id="catalogo"><div class="heading"><div><label>NUESTROS PRODUCTOS</label><h2>Explora el catálogo</h2><p>Encuentra lo que necesitas para tu próxima idea.</p></div><input id="search" type="search" placeholder="⌕ Buscar producto..." aria-label="Buscar producto"></div>
+<div class="filters" id="filters"><button class="active" data-cat="Todos">Todos</button><button data-cat="Escritura">Escritura</button><button data-cat="Cuadernos">Cuadernos</button><button data-cat="Arte">Arte</button><button data-cat="Oficina">Oficina</button></div><div class="grid" id="products" aria-live="polite"></div></section>
+<section class="about" id="nosotros"><div class="star">✦</div><div><label>SOBRE NOSOTROS</label><h2>Un pequeño impulso para grandes ideas.</h2><p>En Punto Escolar reunimos materiales para acompañar el aprendizaje, el trabajo y la creatividad. Queremos que encontrar tus útiles sea fácil y agradable.</p></div></section>
+<section class="contact section" id="contacto"><div><label>¿NECESITAS AYUDA?</label><h2>Estamos para ayudarte.</h2><p>Escríbenos para consultar por productos y disponibilidad.</p></div><a class="btn" href="mailto:contacto@puntoescolar.example">Contactar →</a></section>
+</main><footer><b>Punto <em>Escolar</em></b><span>© <span id="year"></span> Proyecto académico UI/UX</span></footer>
+<div class="shade" id="shade" hidden></div><aside class="drawer" id="drawer" aria-hidden="true"><div class="drawerhead"><h2>Tu carrito</h2><button id="closeCart">✕</button></div><div id="items" class="items"></div><div class="total">Total estimado <b id="total">Bs 0.00</b></div><button class="btn wide" id="checkout">Finalizar consulta</button><small>Demostración académica: no se procesa ningún pago.</small></aside><div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script></body></html>

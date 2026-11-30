@@ -1,0 +1,14 @@
+# Checklist de revisión
+- [ ] La página abre correctamente.
+- [ ] La estructura HTML5 utiliza secciones semánticas.
+- [ ] Los estilos CSS3 se aplican correctamente.
+- [ ] El sitio se adapta a computadora y celular.
+- [ ] La navegación lleva a las secciones correctas.
+- [ ] La búsqueda filtra productos.
+- [ ] Los filtros funcionan por categoría.
+- [ ] Se agregan productos al carrito.
+- [ ] Las cantidades y el total se actualizan.
+- [ ] Se revisaron legibilidad, contraste y facilidad de uso.
+- [ ] Se probó en varios tamaños de pantalla.
+- [ ] Se creó repositorio GitHub y se registraron cambios.
+- [ ] Se publicó con GitHub Pages y se guardó la URL.
